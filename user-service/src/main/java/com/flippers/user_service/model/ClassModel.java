@@ -1,0 +1,101 @@
+package com.flippers.user_service.model;
+
+public class ClassModel {
+
+    // private PromoModel promoModel;
+
+    private Integer idClass;
+
+    private String titleClass;
+
+    private String contentClass;
+
+    private Integer ageMinClass;
+
+    private Integer ageMaxClass;
+
+    private Double priceClass;
+
+    private Integer durationClass;
+
+    private String modeClass;
+
+    public ClassModel() {
+    }
+
+    public ClassModel(String titleClass, String contentClass, Integer ageMinClass, Integer ageMaxClass,
+            Double priceClass, Integer durationClass, String modeClass) {
+        this.titleClass = titleClass;
+        this.contentClass = contentClass;
+        this.ageMinClass = ageMinClass;
+        this.ageMaxClass = ageMaxClass;
+        this.priceClass = priceClass;
+        this.durationClass = durationClass;
+        this.modeClass = modeClass;
+    }
+
+    public Integer getIdClass() {
+        return idClass;
+    }
+
+    public void setIdClass(Integer idClass) {
+        this.idClass = idClass;
+    }
+
+    public String getTitleClass() {
+        return titleClass;
+    }
+
+    public void setTitleClass(String titleClass) {
+        this.titleClass = titleClass;
+    }
+
+    public String getContentClass() {
+        return contentClass;
+    }
+
+    public void setContentClass(String contentClass) {
+        this.contentClass = contentClass;
+    }
+
+    public Integer getAgeMinClass() {
+        return ageMinClass;
+    }
+
+    public void setAgeMinClass(Integer ageMinClass) {
+        this.ageMinClass = ageMinClass;
+    }
+
+    public Integer getAgeMaxClass() {
+        return ageMaxClass;
+    }
+
+    public void setAgeMaxClass(Integer ageMaxClass) {
+        this.ageMaxClass = ageMaxClass;
+    }
+
+    public Double getPriceClass() {
+        return priceClass;
+    }
+
+    public void setPriceClass(Double priceClass) {
+        this.priceClass = priceClass;
+    }
+
+    public Integer getDurationClass() {
+        return durationClass;
+    }
+
+    public void setDurationClass(Integer durationClass) {
+        this.durationClass = durationClass;
+    }
+
+    public String getModeClass() {
+        return modeClass;
+    }
+
+    public void setModeClass(String modeClass) {
+        this.modeClass = modeClass;
+    }
+
+}
